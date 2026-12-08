@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "本地记账",
+    "slug": "local-ledger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "localledger",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4f7cff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.local.ledger",
+      "infoPlist": {
+        "NSCameraUsageDescription": "用于拍摄小票并在本地识别金额与日期，图片不会上传。",
+        "NSPhotoLibraryUsageDescription": "用于选择账单截图并在本地识别，图片不会上传。",
+        "NSMicrophoneUsageDescription": "用于语音输入记账，录音仅在设备端识别，不会上传。"
+      }
+    },
+    "android": {
+      "package": "com.local.ledger",
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-document-picker",
+      "expo-image-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

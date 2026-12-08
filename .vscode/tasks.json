@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Expo: 启动 Metro（Android 设备）",
+      "type": "shell",
+      "command": "npx expo start --dev-client",
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      },
+      "runOptions": {
+        "runOn": "default"
+      }
+    },
+    {
+      "label": "Android: 重新构建并安装原生包",
+      "type": "shell",
+      "command": "npx expo run:android",
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}
